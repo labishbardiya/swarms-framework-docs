@@ -68,6 +68,8 @@ tool_manager = BaseTool(
 
 Convert a callable function to OpenAI function calling schema dictionary.
 
+Write parameter descriptions in a Google-style `Args:` section or a NumPy-style `Parameters` section with a dashed underline. The schema uses those descriptions for the corresponding parameters and keeps the function description separate from the parameter and return sections.
+
 ```python
 schema = tool.func_to_dict(my_function)
 ```
