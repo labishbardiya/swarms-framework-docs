@@ -364,7 +364,7 @@ zip_path = zip_workspace(
 
 ### zip_folders
 
-Zip two folders into a single archive. Each folder appears under its own base name inside the archive. Returns `None`.
+Zip two folders into a single archive. Each folder uses its base name inside the archive. If the names collide, the second folder gets a `_2` suffix. For example, two folders named `reports` appear as `reports/` and `reports_2/`. Returns `None`.
 
 ```python
 from swarms import zip_folders
