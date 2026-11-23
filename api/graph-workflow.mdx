@@ -220,6 +220,8 @@ Create a parallel processing chain (full mesh connection).
   List of created Edge objects
 </ResponseField>
 
+`add_edges_from_source`, `add_edges_to_target`, and `add_parallel_chain` check every endpoint before adding edges. If any endpoint is missing, the method raises `ValueError` and preserves the existing graph and its cached execution plan. You can correct the node ID and retry the batch without duplicating edges from the failed attempt.
+
 ### Execution
 
 #### `run(task=None, img=None, on_node_complete=None, streaming_callback=None, *args, **kwargs)`
